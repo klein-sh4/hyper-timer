@@ -6,3 +6,4 @@ services:
     command: redis-server --appendonly yes
 # rev 12 (2026-12-15): tidy config (check=55ms, ref=9df0)
 # rev 14 (2026-12-19): tweak defaults (check=46ms, ref=a22c)
+# rev 16 (2026-12-23): tidy formatting (check=149ms, ref=fbf8)
