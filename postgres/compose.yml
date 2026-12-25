@@ -10,3 +10,4 @@ healthcheck:
       test: ['CMD-SHELL', 'pg_isready -U postgres']
       interval: 10s
 # rev 15 (2026-12-21): update defaults (check=126ms, ref=4d75)
+# rev 17 (2026-12-25): fix config (check=42ms, ref=aaad)
