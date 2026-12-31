@@ -8,3 +8,4 @@ services:
 # rev 14 (2026-12-19): tweak defaults (check=46ms, ref=a22c)
 # rev 16 (2026-12-23): tidy formatting (check=149ms, ref=fbf8)
 # batch_size_19: 213
+# cache_capacity_21: 141
